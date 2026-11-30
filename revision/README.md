@@ -23,6 +23,9 @@ When everything in a file shows ✅, move on to the next one. If you're stuck fo
 | 6 | `06-nested-loops.js` | loop inside a loop, star patterns | loopInLoop |
 | 7 | `07-practice.js` | confidence round: mixed problems from lessons 1–6, easy → challenge | (none, all new) |
 | 8 | `08-min-max-sum.js` | the `.sort()` trap, "total minus one" trick, several trackers in one pass | (HackerRank Mini-Max Sum) |
+| 9 | `09-reverse-integer.js` | ⚠️ **redo cold**: digit reversal, inside vs outside a range (`&&` / `\|\|`), checking for overflow *before* it happens | palindrome/noStringPalindrome, palindrome/revereseInteger (LeetCode 7) |
+| 10 | `10-valid-palindrome.js` | ⚠️ **redo cold**: two pointers that skip characters, pointers declared outside the loop, allowlist vs blocklist | palindrome/reverseString (LeetCode 125) |
+| 11 | `11-monotonic-array.js` | ⚠️ **redo cold**: don't guess before you know, "flat" isn't a direction, strict `<` / `>`, two-facts version | array/monotonicArray (LeetCode 896) |
 
 ## The one idea to remember
 
